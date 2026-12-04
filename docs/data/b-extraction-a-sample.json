@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "scope": "extraction_proposals",
+  "method": "rules",
+  "items": [
+    {
+      "source_entry_id": "bailian_releases:acb8c2eab275dbf2e55bdb48",
+      "source_id": "bailian_releases",
+      "source_url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-10-27",
+      "observed_at": "2026-11-25T18:27:18+00:00",
+      "published_on": "2026-10-27",
+      "locator": "中国香港 / 2026-10-27 / qwen3.8-flash",
+      "vendor": "Alibaba Cloud",
+      "title": "qwen3.8-flash",
+      "event_type": "non_release",
+      "product": null,
+      "model_ids": [],
+      "version": null,
+      "release_channel": null,
+      "effective_on": null,
+      "summary": null,
+      "evidence": {
+        "claim": null,
+        "product": null,
+        "version": null,
+        "effective_on": null
+      },
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_kind": "excerpt",
+      "method": "rules",
+      "confidence": null,
+      "status": "needs_review",
+      "disposition": "needs_review",
+      "issues": [
+        "title_only_requires_review"
+      ],
+      "raw_prediction": {
+        "id": "bailian_releases:acb8c2eab275dbf2e55bdb48",
+        "type": "non_release",
+        "product": null,
+        "version": null,
+        "channel": null,
+        "quote": null
+      },
+      "existing_event_id": null,
+      "review_proposal": null,
+      "evidence_sha256": "39e325aace49173da55ba46ee96091b01b3fed291af69dcbc4446a5e42d9906e"
+    },
+    {
+      "source_entry_id": "bailian_releases:d7b81a31523b5c3e0cd58e43",
+      "source_id": "bailian_releases",
+      "source_url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-3-2026-10-27",
+      "observed_at": "2026-11-25T18:27:18+00:00",
+      "published_on": "2026-10-27",
+      "locator": "德国-法兰克福 / 2026-10-27 / qwen3.8-flash",
+      "vendor": "Alibaba Cloud",
+      "title": "qwen3.8-flash",
+      "event_type": "non_release",
+      "product": null,
+      "model_ids": [],
+      "version": null,
+      "release_channel": null,
+      "effective_on": null,
+      "summary": null,
+      "evidence": {
+        "claim": null,
+        "product": null,
+        "version": null,
+        "effective_on": null
+      },
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_kind": "excerpt",
+      "method": "rules",
+      "confidence": null,
+      "status": "needs_review",
+      "disposition": "needs_review",
+      "issues": [
+        "title_only_requires_review"
+      ],
+      "raw_prediction": {
+        "id": "bailian_releases:d7b81a31523b5c3e0cd58e43",
+        "type": "non_release",
+        "product": null,
+        "version": null,
+        "channel": null,
+        "quote": null
+      },
+      "existing_event_id": null,
+      "review_proposal": null,
+      "evidence_sha256": "c0aa63c1780ff0b6e9e118df57f7f38fcf630c4fed430519b80ca693e61fa6ba"
+    }
+  ]
+}
