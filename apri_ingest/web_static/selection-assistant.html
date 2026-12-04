@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>模型选型 · APRI</title>
+  <link rel="stylesheet" href="/assets/selection-assistant.css">
+  <script type="module" src="/assets/selection-assistant.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav><a href="/">APRI / 发布情报</a><a href="/api/v1/intelligence/assistant/diagnostics">评测覆盖与权重分析</a></nav>
+      <h1>模型选型助手</h1>
+      <p>按用途、预算和用量筛选模型，逐条核对评测与官方报价。</p>
+    </div>
+  </header>
+  <main class="wrap workspace">
+    <section class="conversation" aria-labelledby="conversation-heading">
+      <div class="panel-header">
+        <h2 id="conversation-heading">选型对话</h2>
+        <button type="button" id="reset" class="text-button">新会话</button>
+      </div>
+      <div class="chat" id="chat" role="log" aria-live="polite">
+        <p class="greeting">你打算用模型做什么？有预算的话，可以一起告诉我。</p>
+      </div>
+      <div class="examples" aria-label="对话示例">
+        <button type="button" data-example="想选做编程的模型，预算每月最多 50 美元。">编程预算示例</button>
+        <button type="button" data-example="做数学推理，按未注明地区的美元报价，每月调用 1 万次，每次输入 1000、输出 250 Token。">数学推理示例</button>
+        <button type="button" data-example="比较前两名。">比较前两名</button>
+      </div>
+      <form id="chat-form">
+        <label for="message" class="sr-only">输入选型需求</label>
+        <textarea rows="2" id="message" maxlength="1200" placeholder="例如：按未注明地区，每月调用 1 万次，每次输入 1000、输出 250 Token。" required></textarea>
+        <div class="form-actions">
+          <label>核算日 <input type="date" id="as-of"></label>
+          <button id="send" type="submit">发送</button>
+        </div>
+        <p id="progress" role="status"></p>
+      </form>
+    </section>
+    <aside class="results" aria-labelledby="results-heading">
+      <div class="panel-header"><h2 id="results-heading">选型结果</h2><span id="result-date"></span></div>
+      <p id="empty" class="muted">补齐选型条件后，这里会显示候选、月费和来源。</p>
+      <div id="cards"></div>
+      <ul id="notes"></ul>
+    </aside>
+  </main>
+</body>
+</html>

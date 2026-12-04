@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-26",
+  "scenario": {
+    "tokens": {
+      "uncached_input": 100000,
+      "cached_input": 0,
+      "output": 20000
+    },
+    "cache_write_included": false
+  },
+  "requested": {
+    "currency": "USD",
+    "region": null,
+    "tier": "standard",
+    "weights_status": "any",
+    "max_cost": 1.0,
+    "use_case": "balanced"
+  },
+  "quality_weight": 0.65,
+  "status": "ok",
+  "excluded": {
+    "missing_or_ambiguous_quote": 3,
+    "over_budget": 1
+  },
+  "items": [
+    {
+      "id": "gemini-4-carbon@high",
+      "model_id": "gemini-4-carbon",
+      "model_name": "Gemini 4 Carbon",
+      "tested_effort": "high",
+      "score": 100.0,
+      "quality_score": 100.0,
+      "quality_coverage": 0.7,
+      "cost_score": 100,
+      "price": {
+        "id": "price_version:447661a4c1cbac78d7a24cab",
+        "model_id": "gemini-4-carbon",
+        "comparison_model_id": null,
+        "model_name": "Gemini 4 Carbon",
+        "provider_model": "gemini-4-carbon",
+        "currency": "USD",
+        "amount": 0.4,
+        "region": null,
+        "tier": "standard",
+        "original_tier": "standard_paid",
+        "conditions": {
+          "effective_through": "2026-11-30",
+          "tier": "standard_paid"
+        },
+        "meter": {
+          "cached_input": 0.1,
+          "output": 10.0,
+          "uncached_input": 2.0
+        },
+        "effective_range": {
+          "active_from": "2026-11-26",
+          "effective_date_basis": "first_observed",
+          "observed_on": "2026-11-26",
+          "offer_id": "pricing_offer:0454834b4a33d6091c2eef4e",
+          "source_locator": "gemini-4-carbon / Standard"
+        },
+        "evidence": {
+          "source_id": "google_pricing",
+          "source_url": "https://aistudio.google.com/docs/pricing.md",
+          "observed_at": "2026-11-25T18:11:59.938655+00:00",
+          "record_id": "price_version:447661a4c1cbac78d7a24cab"
+        },
+        "channel": "official",
+        "rank": 1
+      },
+      "benchmark_evidence": [
+        {
+          "axis": "factual_qa",
+          "weight": 0.15,
+          "score": 100.0,
+          "benchmarks": [
+            {
+              "cohort_id": "benchmark-009",
+              "score": 100.0,
+              "publisher": "Epoch AI",
+              "benchmark": "SimpleQA Verified",
+              "harness": null,
+              "evidence": {
+                "source_id": "epoch_simpleqa",
+                "source_url": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+                "observed_at": "2026-11-25T17:47:24.016382+00:00",
+                "record_id": "epoch_simpleqa:863d6d5f51e20938a55dc10b"
+              },
+              "model_version": "4",
+              "benchmark_version": "Verified"
+            }
+          ]
+        },
+        {
+          "axis": "math_reasoning",
+          "weight": 0.25,
+          "score": 100.0,
+          "benchmarks": [
+            {
+              "cohort_id": "benchmark-004",
+              "score": 100.0,
+              "publisher": "Epoch AI",
+              "benchmark": "FrontierMath Tiers 1–3",
+              "harness": null,
+              "evidence": {
+                "source_id": "epoch_frontiermath",
+                "source_url": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+                "observed_at": "2026-11-25T17:47:24.016382+00:00",
+                "record_id": "epoch_frontiermath:ec3ec2a5189e80a7584a94fd"
+              },
+              "model_version": "4",
+              "benchmark_version": "v2"
+            }
+          ]
+        },
+        {
+          "axis": "preference",
+          "weight": 0.3,
+          "score": 100.0,
+          "benchmarks": [
+            {
+              "cohort_id": "benchmark-001",
+              "score": 100.0,
+              "publisher": "Arena.ai",
+              "benchmark": "Arena text_style_control / overall",
+              "harness": null,
+              "evidence": {
+                "source_id": "arena_text",
+                "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest",
+                "observed_at": "2026-11-25T17:46:58.568453+00:00",
+                "record_id": "arena_text:991821a54c5715a534592ca3"
+              },
+              "model_version": "4",
+              "benchmark_version": null
+            }
+          ]
+        }
+      ],
+      "weights": {
+        "status": "closed_weights",
+        "license": null,
+        "source_url": "https://aistudio.google.com/docs/changelog#11-10-2026"
+      },
+      "rank": 1
+    },
+    {
+      "id": "gemini-4-argon@high",
+      "model_id": "gemini-4-argon",
+      "model_name": "Gemini 4 Argon",
+      "tested_effort": "high",
+      "score": 53.571429,
+      "quality_score": 28.571429,
+      "quality_coverage": 0.7,
+      "cost_score": 100,
+      "price": {
+        "id": "price_version:7501345dd48b644a2e1fc2a7",
+        "model_id": "gemini-4-argon",
+        "comparison_model_id": null,
+        "model_name": "Gemini 4 Argon",
+        "provider_model": "gemini-4-argon",
+        "currency": "USD",
+        "amount": 0.4,
+        "region": null,
+        "tier": "standard",
+        "original_tier": "standard_paid",
+        "conditions": {
+          "effective_through": "2026-11-30",
+          "tier": "standard_paid"
+        },
+        "meter": {
+          "cached_input": 0.1,
+          "output": 10.0,
+          "uncached_input": 2.0
+        },
+        "effective_range": {
+          "active_from": "2026-11-26",
+          "effective_date_basis": "first_observed",
+          "observed_on": "2026-11-26",
+          "offer_id": "pricing_offer:c3cdbf23d4f8378e7f52697c",
+          "source_locator": "gemini-4-argon / Standard"
+        },
+        "evidence": {
+          "source_id": "google_pricing",
+          "source_url": "https://aistudio.google.com/docs/pricing.md",
+          "observed_at": "2026-11-25T18:11:59.938655+00:00",
+          "record_id": "price_version:7501345dd48b644a2e1fc2a7"
+        },
+        "channel": "official",
+        "rank": 1
+      },
+      "benchmark_evidence": [
+        {
+          "axis": "factual_qa",
+          "weight": 0.15,
+          "score": 0.0,
+          "benchmarks": [
+            {
+              "cohort_id": "benchmark-009",
+              "score": 0.0,
+              "publisher": "Epoch AI",
+              "benchmark": "SimpleQA Verified",
+              "harness": null,
+              "evidence": {
+                "source_id": "epoch_simpleqa",
+                "source_url": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+                "observed_at": "2026-11-25T17:47:24.016382+00:00",
+                "record_id": "epoch_simpleqa:e7fc7953784634799c2c8a99"
+              },
+              "model_version": "4",
+              "benchmark_version": "Verified"
+            }
+          ]
+        },
+        {
+          "axis": "math_reasoning",
+          "weight": 0.25,
+          "score": 0.0,
+          "benchmarks": [
+            {
+              "cohort_id": "benchmark-004",
+              "score": 0.0,
+              "publisher": "Epoch AI",
+              "benchmark": "FrontierMath Tiers 1–3",
+              "harness": null,
+              "evidence": {
+                "source_id": "epoch_frontiermath",
+                "source_url": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+                "observed_at": "2026-11-25T17:47:24.016382+00:00",
+                "record_id": "epoch_frontiermath:bbefc8e02b84a61861b5491b"
+              },
+              "model_version": "4",
+              "benchmark_version": "v2"
+            }
+          ]
+        },
+        {
+          "axis": "preference",
+          "weight": 0.3,
+          "score": 66.666667,
+          "benchmarks": [
+            {
+              "cohort_id": "benchmark-001",
+              "score": 66.666667,
+              "publisher": "Arena.ai",
+              "benchmark": "Arena text_style_control / overall",
+              "harness": null,
+              "evidence": {
+                "source_id": "arena_text",
+                "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest",
+                "observed_at": "2026-11-25T17:46:58.568453+00:00",
+                "record_id": "arena_text:2dad2aa94089c51a668afee5"
+              },
+              "model_version": "4",
+              "benchmark_version": null
+            }
+          ]
+        }
+      ],
+      "weights": {
+        "status": "closed_weights",
+        "license": null,
+        "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon"
+      },
+      "rank": 2
+    },
+    {
+      "id": "gpt-6.2-sol@max",
+      "model_id": "gpt-6.2-sol",
+      "model_name": "GPT-6.2 Sol",
+      "tested_effort": "max",
+      "score": 35.0,
+      "quality_score": 0.0,
+      "quality_coverage": 0.6,
+      "cost_score": 100,
+      "price": {
+        "id": "price_version:28665cfa65059282374eb823",
+        "model_id": "gpt-6.2-sol",
+        "comparison_model_id": null,
+        "model_name": "GPT-6.2 Sol",
+        "provider_model": "gpt-6.2-sol",
+        "currency": "USD",
+        "amount": 0.4,
+        "region": null,
+        "tier": "standard",
+        "original_tier": "standard",
+        "conditions": {
+          "context_max_inclusive": true,
+          "context_max_tokens": 272000,
+          "pricing_conditions_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+          "tier": "standard"
+        },
+        "meter": {
+          "cache_write_12h": 5.0,
+          "cache_write_30m": 2.5,
+          "cached_input": 0.1,
+          "output": 10,
+          "uncached_input": 2
+        },
+        "effective_range": {
+          "active_from": "2026-11-26",
+          "effective_date_basis": "first_observed",
+          "observed_on": "2026-11-26",
+          "offer_id": "pricing_offer:ff5e72c73fc2faaabcd3a81a",
+          "source_locator": "standard / gpt-6.2-sol"
+        },
+        "evidence": {
+          "source_id": "openai_pricing",
+          "source_url": "https://developers.openai.com/api/docs/pricing?site_locale=en",
+          "observed_at": "2026-11-25T18:11:58.031916+00:00",
+          "record_id": "price_version:28665cfa65059282374eb823"
+        },
+        "channel": "official",
+        "rank": 1
+      },
+      "benchmark_evidence": [
+        {
+          "axis": "agent_terminal",
+          "weight": 0.3,
+          "score": 0.0,
+          "benchmarks": [
+            {
+              "cohort_id": "benchmark-023",
+              "score": 0.0,
+              "publisher": "Terminal-Bench Team (Stanford, Harbor, Laude Institute)",
+              "benchmark": "Terminal-Bench 4.1",
+              "harness": "Codex",
+              "evidence": {
+                "source_id": "terminal_bench_41",
+                "source_url": "https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/5/leaderboards/4-1-0/rows/ecdbb97b-0d45-46b9-846c-59abf8d902a5",
+                "observed_at": "2026-11-25T17:41:10.093445+00:00",
+                "record_id": "terminal_bench_41:ab38d560860edb885d100616"
+              },
+              "model_version": "6.2",
+              "benchmark_version": "4.1.0"
+            }
+          ]
+        },
+        {
+          "axis": "preference",
+          "weight": 0.3,
+          "score": 0.0,
+          "benchmarks": [
+            {
+              "cohort_id": "benchmark-002",
+              "score": 0.0,
+              "publisher": "Arena.ai",
+              "benchmark": "Arena text_style_control / overall",
+              "harness": null,
+              "evidence": {
+                "source_id": "arena_text",
+                "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest",
+                "observed_at": "2026-11-25T17:46:58.568453+00:00",
+                "record_id": "arena_text:9c7502ef70736fe5f900f7ed"
+              },
+              "model_version": "6.2",
+              "benchmark_version": null
+            }
+          ]
+        }
+      ],
+      "weights": {
+        "status": "closed_weights",
+        "license": null,
+        "source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+      },
+      "rank": 3
+    }
+  ]
+}

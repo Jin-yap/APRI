@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "github_copilot_changelog",
+      "owner": "GitHub",
+      "kind": "official_blog",
+      "url": "https://github.blog/changelog/label/copilot/feed/"
+    },
+    {
+      "id": "openai_news",
+      "owner": "OpenAI",
+      "url": "https://openai.com/news/product-releases/",
+      "kind": "official",
+      "mode": "rss",
+      "adapter_status": "implemented",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "scope": "官方 News RSS 覆盖全站新闻，原始条目需由分类层判断是否属于发布事件"
+    }
+  ],
+  "records": [
+    {
+      "id": "github_copilot_changelog:362ee7bc4f1920475e98c490",
+      "kind": "source_entry",
+      "source_id": "github_copilot_changelog",
+      "source_url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+      "observed_at": "2026-11-26T09:12:03+00:00",
+      "data": {
+        "title": "Gemini 4 Neon in GitHub Copilot",
+        "published_on": "2026-11-18",
+        "excerpt": "Gemini 4 Neon is now generally available in GitHub Copilot. It is designed for agentic coding, multistep tool use, and knowledge work. Accor",
+        "locator": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+        "review_state": "unclassified",
+        "method": "annotated_official_rss"
+      }
+    },
+    {
+      "id": "openai_news:1be4fdd8e6ca80f0ec012771",
+      "kind": "source_entry",
+      "source_id": "openai_news",
+      "source_url": "https://openai.com/index/openai-to-acquire-pierre",
+      "observed_at": "2026-11-26T09:12:03+00:00",
+      "data": {
+        "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+        "published_on": "2026-11-04",
+        "excerpt": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
+        "locator": "https://openai.com/index/openai-to-acquire-pierre",
+        "review_state": "unclassified",
+        "method": "annotated_official_rss"
+      }
+    },
+    {
+      "id": "openai_news:22c2ff8bad8cfd85b49cffce",
+      "kind": "source_entry",
+      "source_id": "openai_news",
+      "source_url": "https://openai.com/index/codex-flexible-pricing-for-teams",
+      "observed_at": "2026-11-26T09:12:03+00:00",
+      "data": {
+        "title": "Codex now offers more flexible pricing for teams",
+        "published_on": "2026-04-02",
+        "excerpt": "Codex now includes pay-as-you-go pricing for ChatGPT Business and Enterprise, providing teams a more flexible option to start and scale adop",
+        "locator": "https://openai.com/index/codex-flexible-pricing-for-teams",
+        "review_state": "unclassified",
+        "method": "annotated_official_rss"
+      }
+    },
+    {
+      "id": "openai_news:dfe7e0c6ff3981408b540af1",
+      "kind": "source_entry",
+      "source_id": "openai_news",
+      "source_url": "https://openai.com/index/introducing-gpt-5-5",
+      "observed_at": "2026-11-26T09:12:03+00:00",
+      "data": {
+        "title": "Introducing GPT-5.5",
+        "published_on": "2026-04-23",
+        "excerpt": "This post introduced GPT-5.5, a model built for complex tasks like coding, research, and data analysis across tools.",
+        "locator": "https://openai.com/index/introducing-gpt-5-5",
+        "review_state": "unclassified",
+        "method": "annotated_official_rss"
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "as_of": "2026-11-28",
+  "catalog_models": 19,
+  "coverage_by_axis": {
+    "agent_terminal": {
+      "comparable_cohorts": 1,
+      "comparable_models": 2,
+      "independent_publishers": 1,
+      "matched_models": 13,
+      "source_rows": 14
+    },
+    "coding": {
+      "comparable_cohorts": 1,
+      "comparable_models": 2,
+      "independent_publishers": 1,
+      "matched_models": 2,
+      "source_rows": 2
+    },
+    "factual_qa": {
+      "comparable_cohorts": 3,
+      "comparable_models": 10,
+      "independent_publishers": 1,
+      "matched_models": 12,
+      "source_rows": 12
+    },
+    "math_reasoning": {
+      "comparable_cohorts": 3,
+      "comparable_models": 11,
+      "independent_publishers": 1,
+      "matched_models": 13,
+      "source_rows": 13
+    },
+    "preference": {
+      "comparable_cohorts": 2,
+      "comparable_models": 11,
+      "independent_publishers": 1,
+      "matched_models": 13,
+      "source_rows": 13
+    }
+  },
+  "methodology": "Fixed eligible configurations and cohort observations. Relative sensitivity only.",
+  "overall_ranked_configurations": 7,
+  "rank_ranges": [
+    {
+      "best": 1,
+      "configured_rank": 1,
+      "id": "claude-fable-5-2@max",
+      "worst": 1
+    },
+    {
+      "best": 1,
+      "configured_rank": 1,
+      "id": "gemini-4-carbon@high",
+      "worst": 1
+    },
+    {
+      "best": 3,
+      "configured_rank": 3,
+      "id": "kimi-k3@max",
+      "worst": 4
+    },
+    {
+      "best": 3,
+      "configured_rank": 4,
+      "id": "gpt-6.2-astra@max",
+      "worst": 4
+    },
+    {
+      "best": 5,
+      "configured_rank": 5,
+      "id": "glm-5.3@max",
+      "worst": 5
+    },
+    {
+      "best": 6,
+      "configured_rank": 6,
+      "id": "gemini-4-argon@high",
+      "worst": 6
+    },
+    {
+      "best": 7,
+      "configured_rank": 7,
+      "id": "gpt-6.2-sol@max",
+      "worst": 7
+    }
+  ],
+  "schema_version": 1,
+  "weight_scenarios": [
+    {
+      "case": "configured",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.3,
+        "factual_qa": 0.15,
+        "math_reasoning": 0.25,
+        "preference": 0.3
+      }
+    },
+    {
+      "case": "equal",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.25,
+        "factual_qa": 0.25,
+        "math_reasoning": 0.25,
+        "preference": 0.25
+      }
+    },
+    {
+      "case": "preference_down20",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.3191489361702128,
+        "factual_qa": 0.1595744680851064,
+        "math_reasoning": 0.26595744680851063,
+        "preference": 0.2553191489361702
+      }
+    },
+    {
+      "case": "preference_up20",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.2830188679245283,
+        "factual_qa": 0.14150943396226415,
+        "math_reasoning": 0.23584905660377356,
+        "preference": 0.33962264150943394
+      }
+    },
+    {
+      "case": "agent_terminal_down20",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.2553191489361702,
+        "factual_qa": 0.1595744680851064,
+        "math_reasoning": 0.26595744680851063,
+        "preference": 0.3191489361702128
+      }
+    },
+    {
+      "case": "agent_terminal_up20",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.33962264150943394,
+        "factual_qa": 0.14150943396226415,
+        "math_reasoning": 0.23584905660377356,
+        "preference": 0.2830188679245283
+      }
+    },
+    {
+      "case": "math_reasoning_down20",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.3157894736842105,
+        "factual_qa": 0.15789473684210525,
+        "math_reasoning": 0.2105263157894737,
+        "preference": 0.3157894736842105
+      }
+    },
+    {
+      "case": "math_reasoning_up20",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.2857142857142857,
+        "factual_qa": 0.14285714285714285,
+        "math_reasoning": 0.2857142857142857,
+        "preference": 0.2857142857142857
+      }
+    },
+    {
+      "case": "factual_qa_down20",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.30927835051546393,
+        "factual_qa": 0.12371134020618557,
+        "math_reasoning": 0.2577319587628866,
+        "preference": 0.30927835051546393
+      }
+    },
+    {
+      "case": "factual_qa_up20",
+      "leaders": [
+        "claude-fable-5-2@max",
+        "gemini-4-carbon@high"
+      ],
+      "weights": {
+        "agent_terminal": 0.2912621359223301,
+        "factual_qa": 0.17475728155339804,
+        "math_reasoning": 0.24271844660194175,
+        "preference": 0.2912621359223301
+      }
+    }
+  ]
+}

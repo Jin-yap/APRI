@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="查阅大模型发布事件、官方证据、待审条目和价格评测。">
+  <title>大模型发布情报</title>
+  <link rel="stylesheet" href="/assets/console.css">
+  <script type="module" src="/assets/console.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell masthead">
+      <div>
+        <p class="eyebrow">APRI</p>
+        <h1>大模型发布情报</h1>
+        <p>跟踪官方发布、核对证据，查看评测与价格。</p>
+      </div>
+      <span class="environment" id="environment">本地预览 · 只读</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="metrics" aria-label="数据概览">
+      <div><span>发布事件</span><strong id="count-releases">–</strong></div>
+      <div><span>已关联证据</span><strong id="count-linked">–</strong></div>
+      <div><span>待审核条目</span><strong id="count-review">–</strong></div>
+    </section>
+    <nav class="sections" aria-label="情报视图">
+      <button type="button" data-view="releases" aria-pressed="true">发布记录</button>
+      <button type="button" data-view="review" aria-pressed="false">审核队列</button>
+      <button type="button" data-view="reference" aria-pressed="false">评测与价格</button>
+      <a href="/selection-assistant">模型选型助手</a>
+    </nav>
+    <section class="workspace" aria-label="记录与详情">
+      <section class="list-pane" aria-label="记录列表">
+        <form class="filters" id="filters">
+          <label class="search">
+            <span>搜索</span>
+            <input name="q" id="search" type="search" placeholder="标题、模型或厂商" maxlength="120">
+          </label>
+          <label id="filter-a-wrap" class="choice" hidden><span id="filter-a-label"></span><select id="filter-a"></select></label>
+          <label id="filter-b-wrap" class="choice" hidden><span id="filter-b-label"></span><select id="filter-b"></select></label>
+          <button type="submit" class="action">查询</button>
+        </form>
+        <div class="list-meta"><p id="result-count" role="status" aria-live="polite">正在读取记录…</p></div>
+        <ul id="record-list" class="record-list"></ul>
+        <footer id="pagination" class="pager" hidden>
+          <button id="previous" type="button">上一页</button>
+          <span id="page-status"></span>
+          <button id="next" type="button">下一页</button>
+        </footer>
+      </section>
+      <aside class="detail-pane" id="detail" aria-label="记录详情">
+        <p class="empty">选择一条记录查看详情。</p>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>

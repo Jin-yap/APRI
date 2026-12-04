@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "scope": "extraction_proposals",
+  "method": "rules",
+  "items": [
+    {
+      "source_entry_id": "github_copilot_changelog:362ee7bc4f1920475e98c490",
+      "source_id": "github_copilot_changelog",
+      "source_url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+      "observed_at": "2026-11-26T09:12:03+00:00",
+      "published_on": "2026-11-18",
+      "locator": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+      "vendor": "GitHub",
+      "title": "Gemini 4 Neon in GitHub Copilot",
+      "event_type": "non_release",
+      "product": null,
+      "model_ids": [],
+      "version": null,
+      "release_channel": null,
+      "effective_on": null,
+      "summary": null,
+      "evidence": {
+        "claim": null,
+        "product": null,
+        "version": null,
+        "effective_on": null
+      },
+      "text_sha256": "b6364c2f2429a7b1be4620880c14919c87b93cbe9eb8bb972b71f4ef27659e5d",
+      "text_kind": "excerpt",
+      "method": "rules",
+      "confidence": null,
+      "status": "needs_review",
+      "disposition": "irrelevant",
+      "issues": [],
+      "raw_prediction": {
+        "id": "github_copilot_changelog:362ee7bc4f1920475e98c490",
+        "type": "non_release",
+        "product": null,
+        "version": null,
+        "channel": null,
+        "quote": null
+      },
+      "existing_event_id": null,
+      "review_proposal": null,
+      "evidence_sha256": "50f78f88fd8b0df537ec7bca6dc89b2dfc6af74794578eeee5bc91c723d295a7"
+    },
+    {
+      "source_entry_id": "openai_news:1be4fdd8e6ca80f0ec012771",
+      "source_id": "openai_news",
+      "source_url": "https://openai.com/index/openai-to-acquire-pierre",
+      "observed_at": "2026-11-26T09:12:03+00:00",
+      "published_on": "2026-11-04",
+      "locator": "https://openai.com/index/openai-to-acquire-pierre",
+      "vendor": "OpenAI",
+      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+      "event_type": "non_release",
+      "product": null,
+      "model_ids": [],
+      "version": null,
+      "release_channel": null,
+      "effective_on": null,
+      "summary": null,
+      "evidence": {
+        "claim": null,
+        "product": null,
+        "version": null,
+        "effective_on": null
+      },
+      "text_sha256": "33297446ed46b3f83fd1bba9a83c0d75e5d1089bdff3ec66273c1ddf339188a1",
+      "text_kind": "excerpt",
+      "method": "rules",
+      "confidence": null,
+      "status": "needs_review",
+      "disposition": "irrelevant",
+      "issues": [],
+      "raw_prediction": {
+        "id": "openai_news:1be4fdd8e6ca80f0ec012771",
+        "type": "non_release",
+        "product": null,
+        "version": null,
+        "channel": null,
+        "quote": null
+      },
+      "existing_event_id": null,
+      "review_proposal": null,
+      "evidence_sha256": "e276ba0a1a15bc360553f62fcbeb252539c864d4772db06e8d8cce9615a4c94c"
+    },
+    {
+      "source_entry_id": "openai_news:22c2ff8bad8cfd85b49cffce",
+      "source_id": "openai_news",
+      "source_url": "https://openai.com/index/codex-flexible-pricing-for-teams",
+      "observed_at": "2026-11-26T09:12:03+00:00",
+      "published_on": "2026-04-02",
+      "locator": "https://openai.com/index/codex-flexible-pricing-for-teams",
+      "vendor": "OpenAI",
+      "title": "Codex now offers more flexible pricing for teams",
+      "event_type": "pricing_change",
+      "product": null,
+      "model_ids": [],
+      "version": null,
+      "release_channel": null,
+      "effective_on": null,
+      "summary": "Codex now offers more flexible pricing for teams",
+      "evidence": {
+        "claim": {
+          "field": "title",
+          "start": 0,
+          "end": 48,
+          "text": "Codex now offers more flexible pricing for teams"
+        },
+        "product": null,
+        "version": null,
+        "effective_on": null
+      },
+      "text_sha256": "7bb139f63b4770b4572d2162aee24137bcf8dcb19686e6e28e412dcae58ceb13",
+      "text_kind": "excerpt",
+      "method": "rules",
+      "confidence": "medium",
+      "status": "needs_review",
+      "disposition": "new_event",
+      "issues": [],
+      "raw_prediction": {
+        "id": "openai_news:22c2ff8bad8cfd85b49cffce",
+        "type": "pricing_change",
+        "product": null,
+        "version": null,
+        "channel": null,
+        "quote": "Codex now offers more flexible pricing for teams"
+      },
+      "existing_event_id": null,
+      "review_proposal": {
+        "action": "create",
+        "evidence_sha256": "7002801cdef1983cad8041ca386ad283e70ca27562f8a080e81624a47c072c88",
+        "event": {
+          "title": "Codex now offers more flexible pricing for teams",
+          "summary": "Codex now offers more flexible pricing for teams",
+          "event_type": "pricing_change",
+          "model_ids": []
+        }
+      },
+      "evidence_sha256": "7002801cdef1983cad8041ca386ad283e70ca27562f8a080e81624a47c072c88"
+    },
+    {
+      "source_entry_id": "openai_news:dfe7e0c6ff3981408b540af1",
+      "source_id": "openai_news",
+      "source_url": "https://openai.com/index/introducing-gpt-5-5",
+      "observed_at": "2026-11-26T09:12:03+00:00",
+      "published_on": "2026-04-23",
+      "locator": "https://openai.com/index/introducing-gpt-5-5",
+      "vendor": "OpenAI",
+      "title": "Introducing GPT-5.5",
+      "event_type": "model_release",
+      "product": null,
+      "model_ids": [],
+      "version": "5.5",
+      "release_channel": "official_release",
+      "effective_on": null,
+      "summary": "Introducing GPT-5.5",
+      "evidence": {
+        "claim": {
+          "field": "title",
+          "start": 0,
+          "end": 19,
+          "text": "Introducing GPT-5.5"
+        },
+        "product": null,
+        "version": {
+          "field": "title",
+          "start": 16,
+          "end": 19,
+          "text": "5.5"
+        },
+        "effective_on": null
+      },
+      "text_sha256": "def140ff6bed28fc52ced059fc8e8aaf163b62681e0d8eb2d9f84a94dbcd3380",
+      "text_kind": "excerpt",
+      "method": "rules",
+      "confidence": "medium",
+      "status": "needs_review",
+      "disposition": "new_event",
+      "issues": [],
+      "raw_prediction": {
+        "id": "openai_news:dfe7e0c6ff3981408b540af1",
+        "type": "model_release",
+        "product": null,
+        "version": "5.5",
+        "channel": null,
+        "quote": "Introducing GPT-5.5"
+      },
+      "existing_event_id": null,
+      "review_proposal": {
+        "action": "create",
+        "evidence_sha256": "f167fdf49047e553e7754f23ac3336495bc3743bfd4a8a084f36013dac23b550",
+        "event": {
+          "title": "Introducing GPT-5.5",
+          "summary": "Introducing GPT-5.5",
+          "event_type": "model_release",
+          "model_ids": []
+        }
+      },
+      "evidence_sha256": "f167fdf49047e553e7754f23ac3336495bc3743bfd4a8a084f36013dac23b550"
+    }
+  ]
+}

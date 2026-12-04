@@ -1,0 +1,834 @@
+{
+  "schema_version": 1,
+  "mode": "local Ollama qwen3.5:9b",
+  "turns": [
+    {
+      "request": {
+        "message": "我需要它找出仓库的回归问题并补上测试，预算每月最多50美元。",
+        "state": null,
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "answer": "还需要这些信息来按同一计费口径比较。",
+        "as_of": "2026-11-28",
+        "excluded": {},
+        "interpretation": "local_llm",
+        "items": [],
+        "questions": [
+          {
+            "field": "region",
+            "text": "按哪个计费地区？可指定中国大陆、美国等地区，也可以明确说“按未注明地区”。"
+          },
+          {
+            "field": "input_tokens_per_request",
+            "text": "单次请求平均输入多少 Token（含缓存命中）？"
+          },
+          {
+            "field": "output_tokens_per_request",
+            "text": "单次请求平均计费输出多少 Token（含可计费推理）？"
+          },
+          {
+            "field": "requests_per_month",
+            "text": "大约每月调用多少次？也可直接提供月度输入和输出 Token 总量。"
+          }
+        ],
+        "schema_version": 1,
+        "state": {
+          "action": "recommend",
+          "awaiting": [
+            "region",
+            "input_tokens_per_request",
+            "output_tokens_per_request",
+            "requests_per_month"
+          ],
+          "last_model_ids": [],
+          "requirements": {
+            "budget": 50,
+            "currency": "USD",
+            "scenario": "coding"
+          },
+          "target_model_ids": []
+        },
+        "status": "clarification_needed",
+        "tools": [],
+        "unavailable": {},
+        "usage": null,
+        "warnings": []
+      },
+      "seconds": 5.126
+    },
+    {
+      "request": {
+        "message": "按未注明地区，每月调用一万次，每次输入1000、输出250，其中缓存输入200。",
+        "state": {
+          "action": "recommend",
+          "awaiting": [
+            "region",
+            "input_tokens_per_request",
+            "output_tokens_per_request",
+            "requests_per_month"
+          ],
+          "last_model_ids": [],
+          "requirements": {
+            "budget": 50,
+            "currency": "USD",
+            "scenario": "coding"
+          },
+          "target_model_ids": []
+        },
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "answer": "按编程需求，当前优先考虑 Gemini 4 Carbon，API 月费估算为 41.2 USD。",
+        "as_of": "2026-11-28",
+        "excluded": {},
+        "interpretation": "rules_fallback",
+        "items": [
+          {
+            "benchmark_evidence": [
+              {
+                "axis": "coding",
+                "benchmarks": [
+                  {
+                    "benchmark": "Arena text_style_control / coding",
+                    "benchmark_version": null,
+                    "cohort_id": "benchmark-001",
+                    "evaluated_on": "2026-11-22",
+                    "evidence": {
+                      "observed_at": "2026-11-28",
+                      "record_id": "arena_text:75c55a513b3856963d27992d",
+                      "source_id": "arena_text",
+                      "source_url": "https://arena.ai/leaderboard/chat/text/coding"
+                    },
+                    "harness": null,
+                    "model_version": "4",
+                    "population": 2,
+                    "publisher": "Arena.ai",
+                    "raw_score": 1567,
+                    "score": 100.0,
+                    "score_lower": null,
+                    "score_unit": "elo",
+                    "score_upper": null,
+                    "votes": null
+                  }
+                ],
+                "score": 100.0,
+                "weight": 1
+              }
+            ],
+            "cost_score": 100,
+            "id": "gemini-4-carbon@high",
+            "model_id": "gemini-4-carbon",
+            "model_name": "Gemini 4 Carbon",
+            "monthly_cost": {
+              "amount": 41.2,
+              "conditions": {
+                "effective_through": "2026-11-30",
+                "tier": "standard_paid"
+              },
+              "currency": "USD",
+              "effective_range": {
+                "active_from": "2026-11-26",
+                "effective_date_basis": "first_observed",
+                "observed_on": "2026-11-26",
+                "offer_id": "pricing_offer:0454834b4a33d6091c2eef4e",
+                "source_locator": "gemini-4-carbon / Standard"
+              },
+              "evidence": {
+                "observed_at": "2026-11-25T18:11:59.938655+00:00",
+                "record_id": "price_version:447661a4c1cbac78d7a24cab",
+                "source_id": "google_pricing",
+                "source_url": "https://aistudio.google.com/docs/pricing.md"
+              },
+              "meter_per_million": {
+                "cached_input": 0.1,
+                "output": 10.0,
+                "uncached_input": 2.0
+              },
+              "original_tier": "standard_paid",
+              "provider_model": "gemini-4-carbon",
+              "region": null,
+              "tier": "standard"
+            },
+            "quality_coverage": 1,
+            "quality_score": 100.0,
+            "rank": 1,
+            "score": 100.0,
+            "tested_effort": "high",
+            "weights": {
+              "license": null,
+              "source_url": "https://aistudio.google.com/docs/changelog#11-10-2026",
+              "status": "closed_weights"
+            }
+          },
+          {
+            "benchmark_evidence": [
+              {
+                "axis": "coding",
+                "benchmarks": [
+                  {
+                    "benchmark": "Arena text_style_control / coding",
+                    "benchmark_version": null,
+                    "cohort_id": "benchmark-001",
+                    "evaluated_on": "2026-11-22",
+                    "evidence": {
+                      "observed_at": "2026-11-28",
+                      "record_id": "arena_text:6bc6f5b5ce0d13c73b0cabdc",
+                      "source_id": "arena_text",
+                      "source_url": "https://arena.ai/leaderboard/chat/text/coding"
+                    },
+                    "harness": null,
+                    "model_version": "4",
+                    "population": 2,
+                    "publisher": "Arena.ai",
+                    "raw_score": 1554,
+                    "score": 0.0,
+                    "score_lower": null,
+                    "score_unit": "elo",
+                    "score_upper": null,
+                    "votes": null
+                  }
+                ],
+                "score": 0.0,
+                "weight": 1
+              }
+            ],
+            "cost_score": 100,
+            "id": "gemini-4-argon@high",
+            "model_id": "gemini-4-argon",
+            "model_name": "Gemini 4 Argon",
+            "monthly_cost": {
+              "amount": 41.2,
+              "conditions": {
+                "effective_through": "2026-11-30",
+                "tier": "standard_paid"
+              },
+              "currency": "USD",
+              "effective_range": {
+                "active_from": "2026-11-26",
+                "effective_date_basis": "first_observed",
+                "observed_on": "2026-11-26",
+                "offer_id": "pricing_offer:c3cdbf23d4f8378e7f52697c",
+                "source_locator": "gemini-4-argon / Standard"
+              },
+              "evidence": {
+                "observed_at": "2026-11-25T18:11:59.938655+00:00",
+                "record_id": "price_version:7501345dd48b644a2e1fc2a7",
+                "source_id": "google_pricing",
+                "source_url": "https://aistudio.google.com/docs/pricing.md"
+              },
+              "meter_per_million": {
+                "cached_input": 0.1,
+                "output": 10.0,
+                "uncached_input": 2.0
+              },
+              "original_tier": "standard_paid",
+              "provider_model": "gemini-4-argon",
+              "region": null,
+              "tier": "standard"
+            },
+            "quality_coverage": 1,
+            "quality_score": 0.0,
+            "rank": 2,
+            "score": 35.0,
+            "tested_effort": "high",
+            "weights": {
+              "license": null,
+              "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon",
+              "status": "closed_weights"
+            }
+          }
+        ],
+        "questions": [],
+        "schema_version": 1,
+        "state": {
+          "action": "recommend",
+          "awaiting": [],
+          "last_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ],
+          "requirements": {
+            "budget": 50,
+            "cached_input_tokens_per_request": 200,
+            "currency": "USD",
+            "input_tokens_per_request": 1000,
+            "output_tokens_per_request": 250,
+            "region": "unspecified",
+            "requests_per_month": 10000,
+            "scenario": "coding"
+          },
+          "target_model_ids": []
+        },
+        "status": "ok",
+        "tools": [
+          "model_catalog",
+          "scenario_benchmark",
+          "monthly_api_cost",
+          "rank_and_filter"
+        ],
+        "unavailable": {},
+        "usage": {
+          "mode": "per_request",
+          "representative_request": {
+            "cached_input": 200,
+            "output": 250,
+            "uncached_input": 800
+          },
+          "requests_per_month": 10000,
+          "tokens_per_month": {
+            "cached_input": 2000000,
+            "output": 2500000,
+            "uncached_input": 8000000
+          }
+        },
+        "warnings": [
+          {
+            "code": "billing_scope",
+            "text": "只使用核算日有效的官方 API 直连报价，按选定币种、地区和计费档匹配。"
+          },
+          {
+            "code": "cost_scope",
+            "text": "月费按所填 Token 用量测算，未计缓存写入、工具调用、存储、税费和包月额度。"
+          },
+          {
+            "code": "benchmark_scope",
+            "text": "评测档位与 API 计费档分别记录。评测使用数据库有效快照，相对得分受样本范围影响。"
+          },
+          {
+            "code": "coding_evidence",
+            "text": "编程专项依据公开编程偏好评测，覆盖取决于入库样本。优先用自己的任务复测。"
+          }
+        ]
+      },
+      "seconds": 8.714
+    },
+    {
+      "request": {
+        "message": "比较前两名。",
+        "state": {
+          "action": "recommend",
+          "awaiting": [],
+          "last_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ],
+          "requirements": {
+            "budget": 50,
+            "cached_input_tokens_per_request": 200,
+            "currency": "USD",
+            "input_tokens_per_request": 1000,
+            "output_tokens_per_request": 250,
+            "region": "unspecified",
+            "requests_per_month": 10000,
+            "scenario": "coding"
+          },
+          "target_model_ids": []
+        },
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "answer": "在指定条件下可比较 2 个型号。按编程得分与成本排序，Gemini 4 Carbon 排在首位。",
+        "as_of": "2026-11-28",
+        "excluded": {},
+        "interpretation": "local_llm",
+        "items": [
+          {
+            "benchmark_evidence": [
+              {
+                "axis": "coding",
+                "benchmarks": [
+                  {
+                    "benchmark": "Arena text_style_control / coding",
+                    "benchmark_version": null,
+                    "cohort_id": "benchmark-001",
+                    "evaluated_on": "2026-11-22",
+                    "evidence": {
+                      "observed_at": "2026-11-28",
+                      "record_id": "arena_text:75c55a513b3856963d27992d",
+                      "source_id": "arena_text",
+                      "source_url": "https://arena.ai/leaderboard/chat/text/coding"
+                    },
+                    "harness": null,
+                    "model_version": "4",
+                    "population": 2,
+                    "publisher": "Arena.ai",
+                    "raw_score": 1567,
+                    "score": 100.0,
+                    "score_lower": null,
+                    "score_unit": "elo",
+                    "score_upper": null,
+                    "votes": null
+                  }
+                ],
+                "score": 100.0,
+                "weight": 1
+              }
+            ],
+            "cost_score": 100,
+            "id": "gemini-4-carbon@high",
+            "model_id": "gemini-4-carbon",
+            "model_name": "Gemini 4 Carbon",
+            "monthly_cost": {
+              "amount": 41.2,
+              "conditions": {
+                "effective_through": "2026-11-30",
+                "tier": "standard_paid"
+              },
+              "currency": "USD",
+              "effective_range": {
+                "active_from": "2026-11-26",
+                "effective_date_basis": "first_observed",
+                "observed_on": "2026-11-26",
+                "offer_id": "pricing_offer:0454834b4a33d6091c2eef4e",
+                "source_locator": "gemini-4-carbon / Standard"
+              },
+              "evidence": {
+                "observed_at": "2026-11-25T18:11:59.938655+00:00",
+                "record_id": "price_version:447661a4c1cbac78d7a24cab",
+                "source_id": "google_pricing",
+                "source_url": "https://aistudio.google.com/docs/pricing.md"
+              },
+              "meter_per_million": {
+                "cached_input": 0.1,
+                "output": 10.0,
+                "uncached_input": 2.0
+              },
+              "original_tier": "standard_paid",
+              "provider_model": "gemini-4-carbon",
+              "region": null,
+              "tier": "standard"
+            },
+            "quality_coverage": 1,
+            "quality_score": 100.0,
+            "rank": 1,
+            "score": 100.0,
+            "tested_effort": "high",
+            "weights": {
+              "license": null,
+              "source_url": "https://aistudio.google.com/docs/changelog#11-10-2026",
+              "status": "closed_weights"
+            }
+          },
+          {
+            "benchmark_evidence": [
+              {
+                "axis": "coding",
+                "benchmarks": [
+                  {
+                    "benchmark": "Arena text_style_control / coding",
+                    "benchmark_version": null,
+                    "cohort_id": "benchmark-001",
+                    "evaluated_on": "2026-11-22",
+                    "evidence": {
+                      "observed_at": "2026-11-28",
+                      "record_id": "arena_text:6bc6f5b5ce0d13c73b0cabdc",
+                      "source_id": "arena_text",
+                      "source_url": "https://arena.ai/leaderboard/chat/text/coding"
+                    },
+                    "harness": null,
+                    "model_version": "4",
+                    "population": 2,
+                    "publisher": "Arena.ai",
+                    "raw_score": 1554,
+                    "score": 0.0,
+                    "score_lower": null,
+                    "score_unit": "elo",
+                    "score_upper": null,
+                    "votes": null
+                  }
+                ],
+                "score": 0.0,
+                "weight": 1
+              }
+            ],
+            "cost_score": 100,
+            "id": "gemini-4-argon@high",
+            "model_id": "gemini-4-argon",
+            "model_name": "Gemini 4 Argon",
+            "monthly_cost": {
+              "amount": 41.2,
+              "conditions": {
+                "effective_through": "2026-11-30",
+                "tier": "standard_paid"
+              },
+              "currency": "USD",
+              "effective_range": {
+                "active_from": "2026-11-26",
+                "effective_date_basis": "first_observed",
+                "observed_on": "2026-11-26",
+                "offer_id": "pricing_offer:c3cdbf23d4f8378e7f52697c",
+                "source_locator": "gemini-4-argon / Standard"
+              },
+              "evidence": {
+                "observed_at": "2026-11-25T18:11:59.938655+00:00",
+                "record_id": "price_version:7501345dd48b644a2e1fc2a7",
+                "source_id": "google_pricing",
+                "source_url": "https://aistudio.google.com/docs/pricing.md"
+              },
+              "meter_per_million": {
+                "cached_input": 0.1,
+                "output": 10.0,
+                "uncached_input": 2.0
+              },
+              "original_tier": "standard_paid",
+              "provider_model": "gemini-4-argon",
+              "region": null,
+              "tier": "standard"
+            },
+            "quality_coverage": 1,
+            "quality_score": 0.0,
+            "rank": 2,
+            "score": 35.0,
+            "tested_effort": "high",
+            "weights": {
+              "license": null,
+              "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-argon",
+              "status": "closed_weights"
+            }
+          }
+        ],
+        "questions": [],
+        "schema_version": 1,
+        "state": {
+          "action": "compare",
+          "awaiting": [],
+          "last_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ],
+          "requirements": {
+            "budget": 50,
+            "cached_input_tokens_per_request": 200,
+            "currency": "USD",
+            "input_tokens_per_request": 1000,
+            "output_tokens_per_request": 250,
+            "region": "unspecified",
+            "requests_per_month": 10000,
+            "scenario": "coding"
+          },
+          "target_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ]
+        },
+        "status": "ok",
+        "tools": [
+          "model_catalog",
+          "scenario_benchmark",
+          "monthly_api_cost",
+          "rank_and_filter"
+        ],
+        "unavailable": {},
+        "usage": {
+          "mode": "per_request",
+          "representative_request": {
+            "cached_input": 200,
+            "output": 250,
+            "uncached_input": 800
+          },
+          "requests_per_month": 10000,
+          "tokens_per_month": {
+            "cached_input": 2000000,
+            "output": 2500000,
+            "uncached_input": 8000000
+          }
+        },
+        "warnings": [
+          {
+            "code": "billing_scope",
+            "text": "只使用核算日有效的官方 API 直连报价，按选定币种、地区和计费档匹配。"
+          },
+          {
+            "code": "cost_scope",
+            "text": "月费按所填 Token 用量测算，未计缓存写入、工具调用、存储、税费和包月额度。"
+          },
+          {
+            "code": "benchmark_scope",
+            "text": "评测档位与 API 计费档分别记录。评测使用数据库有效快照，相对得分受样本范围影响。"
+          },
+          {
+            "code": "coding_evidence",
+            "text": "编程专项依据公开编程偏好评测，覆盖取决于入库样本。优先用自己的任务复测。"
+          }
+        ]
+      },
+      "seconds": 3.292
+    },
+    {
+      "request": {
+        "message": "为什么推荐第一名？",
+        "state": {
+          "action": "compare",
+          "awaiting": [],
+          "last_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ],
+          "requirements": {
+            "budget": 50,
+            "cached_input_tokens_per_request": 200,
+            "currency": "USD",
+            "input_tokens_per_request": 1000,
+            "output_tokens_per_request": 250,
+            "region": "unspecified",
+            "requests_per_month": 10000,
+            "scenario": "coding"
+          },
+          "target_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ]
+        },
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "answer": "Gemini 4 Carbon 有编程偏好评测记录，月费估算为 41.2 USD。下方可核对原始分数和报价。",
+        "as_of": "2026-11-28",
+        "excluded": {},
+        "interpretation": "local_llm",
+        "items": [
+          {
+            "benchmark_evidence": [
+              {
+                "axis": "coding",
+                "benchmarks": [
+                  {
+                    "benchmark": "Arena text_style_control / coding",
+                    "benchmark_version": null,
+                    "cohort_id": "benchmark-001",
+                    "evaluated_on": "2026-11-22",
+                    "evidence": {
+                      "observed_at": "2026-11-28",
+                      "record_id": "arena_text:75c55a513b3856963d27992d",
+                      "source_id": "arena_text",
+                      "source_url": "https://arena.ai/leaderboard/chat/text/coding"
+                    },
+                    "harness": null,
+                    "model_version": "4",
+                    "population": 2,
+                    "publisher": "Arena.ai",
+                    "raw_score": 1567,
+                    "score": 100.0,
+                    "score_lower": null,
+                    "score_unit": "elo",
+                    "score_upper": null,
+                    "votes": null
+                  }
+                ],
+                "score": 100.0,
+                "weight": 1
+              }
+            ],
+            "cost_score": 100,
+            "id": "gemini-4-carbon@high",
+            "model_id": "gemini-4-carbon",
+            "model_name": "Gemini 4 Carbon",
+            "monthly_cost": {
+              "amount": 41.2,
+              "conditions": {
+                "effective_through": "2026-11-30",
+                "tier": "standard_paid"
+              },
+              "currency": "USD",
+              "effective_range": {
+                "active_from": "2026-11-26",
+                "effective_date_basis": "first_observed",
+                "observed_on": "2026-11-26",
+                "offer_id": "pricing_offer:0454834b4a33d6091c2eef4e",
+                "source_locator": "gemini-4-carbon / Standard"
+              },
+              "evidence": {
+                "observed_at": "2026-11-25T18:11:59.938655+00:00",
+                "record_id": "price_version:447661a4c1cbac78d7a24cab",
+                "source_id": "google_pricing",
+                "source_url": "https://aistudio.google.com/docs/pricing.md"
+              },
+              "meter_per_million": {
+                "cached_input": 0.1,
+                "output": 10.0,
+                "uncached_input": 2.0
+              },
+              "original_tier": "standard_paid",
+              "provider_model": "gemini-4-carbon",
+              "region": null,
+              "tier": "standard"
+            },
+            "quality_coverage": 1,
+            "quality_score": 100.0,
+            "rank": 1,
+            "score": 100.0,
+            "tested_effort": "high",
+            "weights": {
+              "license": null,
+              "source_url": "https://aistudio.google.com/docs/changelog#11-10-2026",
+              "status": "closed_weights"
+            }
+          }
+        ],
+        "questions": [],
+        "schema_version": 1,
+        "state": {
+          "action": "explain",
+          "awaiting": [],
+          "last_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ],
+          "requirements": {
+            "budget": 50,
+            "cached_input_tokens_per_request": 200,
+            "currency": "USD",
+            "input_tokens_per_request": 1000,
+            "output_tokens_per_request": 250,
+            "region": "unspecified",
+            "requests_per_month": 10000,
+            "scenario": "coding"
+          },
+          "target_model_ids": [
+            "gemini-4-carbon"
+          ]
+        },
+        "status": "ok",
+        "tools": [
+          "model_catalog",
+          "scenario_benchmark",
+          "monthly_api_cost",
+          "rank_and_filter"
+        ],
+        "unavailable": {},
+        "usage": {
+          "mode": "per_request",
+          "representative_request": {
+            "cached_input": 200,
+            "output": 250,
+            "uncached_input": 800
+          },
+          "requests_per_month": 10000,
+          "tokens_per_month": {
+            "cached_input": 2000000,
+            "output": 2500000,
+            "uncached_input": 8000000
+          }
+        },
+        "warnings": [
+          {
+            "code": "billing_scope",
+            "text": "只使用核算日有效的官方 API 直连报价，按选定币种、地区和计费档匹配。"
+          },
+          {
+            "code": "cost_scope",
+            "text": "月费按所填 Token 用量测算，未计缓存写入、工具调用、存储、税费和包月额度。"
+          },
+          {
+            "code": "benchmark_scope",
+            "text": "评测档位与 API 计费档分别记录。评测使用数据库有效快照，相对得分受样本范围影响。"
+          },
+          {
+            "code": "coding_evidence",
+            "text": "编程专项依据公开编程偏好评测，覆盖取决于入库样本。优先用自己的任务复测。"
+          }
+        ]
+      },
+      "seconds": 3.376
+    },
+    {
+      "request": {
+        "message": "再推荐一下，预算改成40美元。",
+        "state": {
+          "action": "explain",
+          "awaiting": [],
+          "last_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ],
+          "requirements": {
+            "budget": 50,
+            "cached_input_tokens_per_request": 200,
+            "currency": "USD",
+            "input_tokens_per_request": 1000,
+            "output_tokens_per_request": 250,
+            "region": "unspecified",
+            "requests_per_month": 10000,
+            "scenario": "coding"
+          },
+          "target_model_ids": [
+            "gemini-4-carbon"
+          ]
+        },
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "answer": "当前可核价的候选都超过了这次的月预算。",
+        "as_of": "2026-11-28",
+        "excluded": {
+          "over_budget": 2
+        },
+        "interpretation": "local_llm",
+        "items": [],
+        "questions": [],
+        "schema_version": 1,
+        "state": {
+          "action": "recommend",
+          "awaiting": [],
+          "last_model_ids": [
+            "gemini-4-carbon",
+            "gemini-4-argon"
+          ],
+          "requirements": {
+            "budget": 40,
+            "cached_input_tokens_per_request": 200,
+            "currency": "USD",
+            "input_tokens_per_request": 1000,
+            "output_tokens_per_request": 250,
+            "region": "unspecified",
+            "requests_per_month": 10000,
+            "scenario": "coding"
+          },
+          "target_model_ids": []
+        },
+        "status": "insufficient_data",
+        "tools": [
+          "model_catalog",
+          "scenario_benchmark",
+          "monthly_api_cost",
+          "rank_and_filter"
+        ],
+        "unavailable": {},
+        "usage": {
+          "mode": "per_request",
+          "representative_request": {
+            "cached_input": 200,
+            "output": 250,
+            "uncached_input": 800
+          },
+          "requests_per_month": 10000,
+          "tokens_per_month": {
+            "cached_input": 2000000,
+            "output": 2500000,
+            "uncached_input": 8000000
+          }
+        },
+        "warnings": [
+          {
+            "code": "billing_scope",
+            "text": "只使用核算日有效的官方 API 直连报价，按选定币种、地区和计费档匹配。"
+          },
+          {
+            "code": "cost_scope",
+            "text": "月费按所填 Token 用量测算，未计缓存写入、工具调用、存储、税费和包月额度。"
+          },
+          {
+            "code": "benchmark_scope",
+            "text": "评测档位与 API 计费档分别记录。评测使用数据库有效快照，相对得分受样本范围影响。"
+          },
+          {
+            "code": "coding_evidence",
+            "text": "编程专项依据公开编程偏好评测，覆盖取决于入库样本。优先用自己的任务复测。"
+          }
+        ]
+      },
+      "seconds": 4.314
+    }
+  ]
+}
